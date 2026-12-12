@@ -31,9 +31,47 @@
 }
 
 @utility active-nav {
-  @apply underline decoration-wavy decoration-2 underline-offset-8;
+  @apply text-accent underline decoration-solid decoration-2 underline-offset-8;
 }
 
 :target {
   scroll-margin-block: 1rem;
+}
+
+/* Seva Hub's warm paper palette and soft surfaces, preserving blog geometry. */
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.025em;
+    font-weight: 800;
+  }
+
+  button,
+  [role="button"] {
+    border-radius: 14px;
+  }
+
+  input,
+  textarea,
+  select {
+    background-color: var(--surface);
+    border-radius: 16px;
+    box-shadow: var(--soft-shadow);
+  }
+
+  .app-prose img,
+  .app-prose pre {
+    border-radius: 16px;
+    box-shadow: var(--soft-shadow);
+  }
+
+  .app-prose a {
+    text-decoration-style: solid;
+  }
 }
