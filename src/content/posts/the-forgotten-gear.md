@@ -50,6 +50,10 @@ As cyclists, we actively work on the first two. We plan what we eat before a rid
 
 But what about the other two? Can we consciously work on our breath and our state of mind?
 
+There's a practical reason for cyclists to pay attention to breathing, too. In [a study](https://pubmed.ncbi.nlm.nih.gov/11560075/), sedentary participants who completed respiratory muscle training were able to cycle 24% longer at a fixed workload. The researchers linked the improvement to the respiratory system rather than changes in heart function.
+
+[A more recent study](https://pmc.ncbi.nlm.nih.gov/articles/PMC11208087/) looked at how trained cyclists move their chest and abdomen while breathing. It found a distinctive pattern involving the lower chest and abdomen. It's a reminder that breathing is part of the physical work of cycling, and a useful place to begin exploring the mind–breath connection.
+
 ## Every emotion has a breathing rhythm
 
 Think about how you breathe when you are angry, anxious, excited or completely relaxed. Every emotional state has its own breathing pattern.
@@ -66,11 +70,13 @@ One practice I'd like to talk about is Sudarshan Kriya, also known as SKY Breath
 
 The first time I did it, it felt like I had just finished a marathon, and afterwards I was completely zoned out, in that same blissful space I had only ever found on a long ride. The difference is that I got there sitting still, with no traffic to watch.
 
-To be fair, these benefits won't necessarily make you faster or give you more physical endurance. But they open up a dimension of training that goes beyond the physical. Perhaps the next upgrade we need isn't always to the bicycle, but to the person riding it.
+To be fair, these benefits does not gurantee that you will ride faster or longer. It does gurantee more contentment and satisfaction. It opens up a dimension of balancing the body and the mind. 
+
+Perhaps the next upgrade we need isn't always to the bicycle, but to the person riding it.
 
 ## If you're curious
 
-If this sparks your curiosity, the Art of Living Happiness Program, which includes SKY Breath Meditation, is happening from **Friday, 18 December to Sunday, 20 December 2026** at the Nagvara Center, close to many of our riding routes.
+If this sparks your curiosity, the Art of Living Happiness Program, which includes Sudarshan Kriya, is happening from **Friday, 18 December to Sunday, 20 December 2026**, from **6:30 am to 9:30 am each day**, at the Nagvara Center.
 
 - **Location:** [Nagvara Center on Google Maps](https://maps.app.goo.gl/vjR9BJAeHfv2E9z58)
 - **Registration:** <https://aolt.in/1071145>
